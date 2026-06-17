@@ -3,113 +3,139 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Khoja Ahmed Yasawi Project</title>
+<title>Khoja Ahmed Yasawi Knowledge Graph Project</title>
 
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
-    margin:0;
-    font-family: Georgia, "Times New Roman", serif;
-    background:#15130e;
-    color:#f3ead8;
-    line-height:1.7;
+  margin:0;
+  font-family: "Georgia", serif;
+  background:#f6efe4;
+  color:#2e261d;
+  line-height:1.7;
 }
 nav{
-    position:sticky;
-    top:0;
-    z-index:10;
-    background:#15130eea;
-    padding:14px;
-    text-align:center;
-    border-bottom:1px solid #b99b5d;
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:#fff8ecf2;
+  border-bottom:2px solid #d7a15d;
+  padding:14px;
+  text-align:center;
 }
 nav a{
-    color:#d7bd7f;
-    text-decoration:none;
-    margin:0 10px;
-    font-size:14px;
+  color:#006c70;
+  text-decoration:none;
+  margin:0 9px;
+  font-size:14px;
+  font-weight:bold;
 }
 .hero{
-    min-height:100vh;
-    background:
-    linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.82)),
-    url("https://commons.wikimedia.org/wiki/Special:FilePath/Mausoleum%20of%20Khoja%20Ahmed%20Yasawi.jpg");
-    background-size:cover;
-    background-position:center;
-    display:flex;
-    align-items:center;
-    padding:60px 8%;
+  min-height:100vh;
+  background:
+  linear-gradient(rgba(0,76,80,.45),rgba(246,239,228,.92)),
+  url("https://commons.wikimedia.org/wiki/Special:FilePath/Mausoleum%20of%20Khoja%20Ahmed%20Yasawi.jpg");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  padding:70px 8%;
 }
 .hero-box{
-    max-width:760px;
-    background:#15130ecc;
-    border:1px solid #b99b5d;
-    border-radius:28px;
-    padding:45px;
+  max-width:850px;
+  background:rgba(255,248,236,.9);
+  border:3px solid #d7a15d;
+  border-radius:28px;
+  padding:45px;
+  box-shadow:0 15px 40px rgba(0,0,0,.18);
 }
-h1{font-size:56px;line-height:1.05;color:#f6d98d;margin:0 0 20px}
-h2{font-size:40px;color:#d7bd7f;border-bottom:1px solid #8f7849;padding-bottom:10px}
-h3{color:#f6d98d}
+h1{
+  font-size:56px;
+  color:#006c70;
+  line-height:1.05;
+  margin:0 0 18px;
+}
+h2{
+  font-size:38px;
+  color:#006c70;
+  border-bottom:3px solid #d7a15d;
+  padding-bottom:10px;
+}
+h3{color:#b35f2a}
 section{padding:70px 9%}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
 .card{
-    background:#ffffff12;
-    border:1px solid #b99b5d80;
-    border-radius:22px;
-    padding:26px;
+  background:#fffaf1;
+  border:2px solid #e0bd83;
+  border-radius:22px;
+  padding:26px;
+  box-shadow:0 5px 18px rgba(0,0,0,.08);
 }
 .photo{
-    min-height:360px;
-    border-radius:22px;
-    background-size:cover;
-    background-position:center;
-    border:1px solid #b99b5d80;
+  min-height:340px;
+  border-radius:22px;
+  background-size:cover;
+  background-position:center;
+  border:3px solid #d7a15d;
 }
-.p1{background-image:linear-gradient(rgba(0,0,0,.15),rgba(0,0,0,.45)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Mausoleum%20of%20Khoja%20Ahmed%20Yasawi%2010.jpg")}
-.p2{background-image:linear-gradient(rgba(0,0,0,.15),rgba(0,0,0,.45)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Mausoleum%20of%20Khoja%20Ahmed%20Yasawi%20in%20Hazrat-e%20Turkestan%2C%20Kazakhstan.jpg")}
-.p3{background-image:linear-gradient(rgba(0,0,0,.2),rgba(0,0,0,.5)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Mausoleum%20of%20Khoja%20Ahmed%20Yasavi%20in%20Turkestan%2C%20Kazakhstan.jpg")}
+.p1{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Mausoleum%20of%20Khoja%20Ahmed%20Yasawi%2010.jpg")}
+.p2{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Mausoleum%20of%20Khoja%20Ahmed%20Yasawi%20in%20Hazrat-e%20Turkestan%2C%20Kazakhstan.jpg")}
+.p3{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Registan%20square%20Samarkand.jpg")}
 .tag{
-    display:inline-block;
-    border:1px solid #d7bd7f;
-    color:#f6d98d;
-    border-radius:20px;
-    padding:5px 12px;
-    margin:4px;
-    font-size:13px;
+  display:inline-block;
+  background:#006c70;
+  color:white;
+  padding:6px 13px;
+  border-radius:20px;
+  margin:4px;
+  font-size:13px;
 }
 pre{
-    background:#0d0c09;
-    padding:18px;
-    border-radius:16px;
-    overflow-x:auto;
-    border:1px solid #b99b5d80;
+  background:#073b3f;
+  color:#fff8ec;
+  padding:18px;
+  border-radius:16px;
+  overflow-x:auto;
+  font-size:14px;
 }
 table{
-    width:100%;
-    border-collapse:collapse;
-    margin-top:20px;
+  width:100%;
+  border-collapse:collapse;
+  margin-top:18px;
+  background:white;
 }
-td,th{
-    border:1px solid #b99b5d80;
-    padding:13px;
-    vertical-align:top;
+th,td{
+  border:1px solid #d7a15d;
+  padding:13px;
+  vertical-align:top;
 }
-th{background:#b99b5d30;color:#f6d98d}
+th{
+  background:#006c70;
+  color:white;
+}
+.proof{
+  background:#f1dfc2;
+  border-left:6px solid #b35f2a;
+  padding:14px;
+  border-radius:10px;
+  margin-top:14px;
+}
 .footer{
-    text-align:center;
-    padding:80px 20px;
-    background:
-    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.9)),
-    url("https://commons.wikimedia.org/wiki/Special:FilePath/Mausoleum%20of%20Khoja%20Ahmed%20Yasawi.jpg");
-    background-size:cover;
-    background-position:center;
+  text-align:center;
+  padding:80px 20px;
+  background:
+  linear-gradient(rgba(0,108,112,.65),rgba(0,0,0,.65)),
+  url("https://commons.wikimedia.org/wiki/Special:FilePath/Registan%20square%20Samarkand.jpg");
+  background-size:cover;
+  background-position:center;
+  color:white;
 }
-.footer h2{border:none;font-size:54px}
+.footer h2{border:none;color:#fff8ec;font-size:52px}
 @media(max-width:800px){
-    .grid{grid-template-columns:1fr}
-    h1{font-size:38px}
-    section{padding:45px 6%}
+  .grid{grid-template-columns:1fr}
+  h1{font-size:38px}
+  section{padding:45px 6%}
 }
 </style>
 </head>
@@ -117,8 +143,11 @@ th{background:#b99b5d30;color:#f6d98d}
 <body>
 
 <nav>
-<a href="#overview">Overview</a>
-<a href="#rq">Research Questions</a>
+<a href="#intro">Introduction</a>
+<a href="#tools">Tools</a>
+<a href="#why">Why Topic</a>
+<a href="#hypothesis">Hypothesis</a>
+<a href="#methodology">Methodology</a>
 <a href="#sparql">SPARQL</a>
 <a href="#gaps">Gaps</a>
 <a href="#llm">LLMs</a>
@@ -130,77 +159,125 @@ th{background:#b99b5d30;color:#f6d98d}
 <header class="hero">
 <div class="hero-box">
 <h1>Mausoleum of Khoja Ahmed Yasawi</h1>
-<p>Knowledge Graph Enrichment using Wikidata, SPARQL and Large Language Models</p>
+<p><strong>Knowledge Graph Enrichment using Wikidata, SPARQL and Large Language Models</strong></p>
 <p>KE4H Project — Knowledge Engineering for the Humanities</p>
-<p>
+<p><strong>Presented by:</strong> Gulnara Kozmet & Sevara Abdulazizova</p>
+<p><strong>Programme:</strong> Language, Society and Communication</p>
 <span class="tag">Wikidata</span>
 <span class="tag">SPARQL</span>
-<span class="tag">LLMs</span>
-<span class="tag">RDF Triples</span>
-<span class="tag">Cultural Heritage</span>
-</p>
+<span class="tag">RDF</span>
+<span class="tag">ChatGPT</span>
+<span class="tag">Gemini</span>
 </div>
 </header>
 
-<section id="overview">
-<h2>Project Overview</h2>
+<section id="intro">
+<h2>Introduction</h2>
 <div class="grid">
 <div class="card">
-<h3>Topic</h3>
-<p>This project focuses on the Mausoleum of Khoja Ahmed Yasawi, a major cultural and religious monument located in Turkistan, Kazakhstan.</p>
-<p>The project investigates how this monument is represented in Wikidata and how its knowledge graph representation can be enriched with missing cultural and religious information.</p>
+<p>
+This project explores the representation of the Mausoleum of Khoja Ahmed Yasawi in Wikidata.
+The mausoleum is one of the most important cultural and religious monuments in Kazakhstan.
+</p>
+<p>
+Our project investigates how structured knowledge about this monument can be enriched through
+SPARQL exploration and Large Language Models.
+</p>
 </div>
 <div class="photo p1"></div>
 </div>
+</section>
 
-<div class="grid" style="margin-top:26px">
+<section id="tools">
+<h2>Tools Used</h2>
+<div class="grid">
 <div class="card">
-<h3>Wikidata Entity</h3>
-<p><strong>Mausoleum of Khoja Ahmed Yasawi</strong></p>
-<p>Wikidata ID: <strong>Q46069</strong></p>
-<p>Wikidata already contains factual information such as location, country, architectural style, UNESCO status, and historical metadata.</p>
+<ul>
+<li><strong>Wikidata</strong> — main knowledge graph</li>
+<li><strong>Wikidata Query Service</strong> — SPARQL endpoint</li>
+<li><strong>SPARQL</strong> — query language for RDF graphs</li>
+<li><strong>ChatGPT</strong> — LLM for RDF generation</li>
+<li><strong>Gemini</strong> — LLM for comparison</li>
+<li><strong>GitHub Pages</strong> — website publication</li>
+</ul>
 </div>
 <div class="card">
-<h3>Project Goal</h3>
-<p>The goal is to identify missing or underrepresented knowledge and propose RDF triples that could enrich the knowledge graph.</p>
+<p>
+These tools allowed us to move from structured data exploration to semantic enrichment.
+SPARQL was used to identify what Wikidata already contains, while LLMs were used to propose
+new triples for missing knowledge.
+</p>
+</div>
+</div>
+</section>
+
+<section id="why">
+<h2>Why We Chose This Topic</h2>
+<div class="card">
+<p>
+We chose the Mausoleum of Khoja Ahmed Yasawi because it is strongly connected to Kazakhstan's
+cultural, religious and historical heritage.
+</p>
+<p>
+The topic is relevant to the humanities because it involves memory, religion, architecture,
+identity, pilgrimage and cultural transmission.
+</p>
+<p>
+It also provides a strong case for knowledge graph enrichment: Wikidata contains factual metadata,
+but several cultural and spiritual dimensions are underrepresented.
+</p>
+</div>
+</section>
+
+<section id="hypothesis">
+<h2>Hypothesis and Objectives</h2>
+<div class="grid">
+<div class="card">
+<h3>Hypothesis</h3>
+<p>
+Wikidata contains basic factual information about the Mausoleum of Khoja Ahmed Yasawi,
+but lacks deeper cultural, religious and symbolic knowledge.
+</p>
+</div>
+<div class="card">
+<h3>Objectives</h3>
 <ul>
-<li>SPARQL exploration of Wikidata</li>
-<li>Knowledge gap identification</li>
-<li>LLM-based enrichment with ChatGPT and Gemini</li>
-<li>Human assessment of the generated triples</li>
+<li>Explore the Wikidata entry Q46069.</li>
+<li>Identify missing semantic information.</li>
+<li>Use SPARQL to verify existing and missing data.</li>
+<li>Use ChatGPT and Gemini to generate RDF triples.</li>
+<li>Evaluate the outputs through human assessment.</li>
 </ul>
 </div>
 </div>
 </section>
 
-<section id="rq">
-<h2>Research Questions</h2>
+<section id="methodology">
+<h2>Methodology</h2>
 <div class="card">
-<h3>Main Research Question</h3>
-<p><strong>What cultural, religious, and historical information about the Mausoleum of Khoja Ahmed Yasawi is missing from Wikidata, and how can it be added using Large Language Models?</strong></p>
-</div>
-
-<div class="grid" style="margin-top:26px">
-<div class="card"><h3>RQ1</h3><p>What information about the mausoleum is already represented in Wikidata?</p></div>
-<div class="card"><h3>RQ2</h3><p>Which cultural and religious aspects are missing or underrepresented?</p></div>
-<div class="card"><h3>RQ3</h3><p>How can ChatGPT and Gemini support RDF triple generation?</p></div>
-<div class="card"><h3>RQ4</h3><p>Which model produces more useful outputs for targeted knowledge graph enrichment?</p></div>
+<ol>
+<li>We selected the Mausoleum of Khoja Ahmed Yasawi as the main cultural heritage entity.</li>
+<li>We explored its Wikidata entry using SPARQL queries.</li>
+<li>We identified factual information already present in the graph.</li>
+<li>We searched for missing cultural, religious and pilgrimage-related knowledge.</li>
+<li>We tested three prompting techniques: zero-shot, few-shot and chain-of-thought.</li>
+<li>We compared ChatGPT and Gemini outputs.</li>
+<li>We selected final RDF triples for knowledge graph enrichment.</li>
+<li>We published the project using GitHub Pages.</li>
+</ol>
 </div>
 </section>
 
 <section id="sparql">
-<h2>SPARQL Queries</h2>
-<p>SPARQL queries were used to explore existing information in Wikidata and identify missing semantic information.</p>
+<h2>SPARQL Queries and Proofs</h2>
 
 <div class="card">
 <h3>Query 1 — Basic Exploration</h3>
-<p>This query retrieved the main properties and values associated with the mausoleum.</p>
-<p><strong>Evidence:</strong> Wikidata contains country, location, Timurid architecture, World Heritage Site status, Timur, and construction date.</p>
+<p>This query retrieves the main properties and values associated with Q46069.</p>
 <pre>SELECT ?propertyLabel ?valueLabel
 WHERE {
   wd:Q46069 ?p ?value .
   ?property wikibase:directClaim ?p .
-
   SERVICE wikibase:label {
     bd:serviceParam wikibase:language "en".
     ?property rdfs:label ?propertyLabel .
@@ -208,11 +285,16 @@ WHERE {
   }
 }
 LIMIT 50</pre>
+<div class="proof">
+<strong>Proof:</strong> Results showed country = Kazakhstan, location = Turkistan,
+architectural style = Timurid architecture, heritage designation = World Heritage Site,
+commissioned by = Timur, and inception = 1400.
+</div>
 </div>
 
 <div class="card">
 <h3>Query 2 — DISTINCT</h3>
-<p>This query retrieved unique heritage designations and confirmed the World Heritage Site status.</p>
+<p>This query retrieves unique heritage designations.</p>
 <pre>SELECT DISTINCT ?heritageLabel
 WHERE {
   wd:Q46069 wdt:P1435 ?heritage .
@@ -221,33 +303,35 @@ WHERE {
     ?heritage rdfs:label ?heritageLabel .
   }
 }</pre>
+<div class="proof">
+<strong>Proof:</strong> The query confirmed the monument's World Heritage Site designation.
+</div>
 </div>
 
 <div class="card">
 <h3>Query 3 — OPTIONAL</h3>
-<p>This query checked whether architect information exists. No architect was returned.</p>
+<p>This query checks whether architect information is available.</p>
 <pre>SELECT ?itemLabel ?architectLabel
 WHERE {
   VALUES ?item { wd:Q46069 }
-
   OPTIONAL { ?item wdt:P84 ?architect . }
-
   SERVICE wikibase:label {
     bd:serviceParam wikibase:language "en".
   }
 }</pre>
+<div class="proof">
+<strong>Proof:</strong> No architect was returned, showing that this information is missing or not explicitly represented.
+</div>
 </div>
 
 <div class="card">
 <h3>Query 4 — FILTER</h3>
-<p>This query filtered out image-related information and focused on descriptive properties.</p>
+<p>This query filters out image-related properties and focuses on descriptive metadata.</p>
 <pre>SELECT ?propertyLabel ?valueLabel
 WHERE {
   wd:Q46069 ?p ?value .
   ?property wikibase:directClaim ?p .
-
   FILTER(?property != wd:P18)
-
   SERVICE wikibase:label {
     bd:serviceParam wikibase:language "en".
     ?property rdfs:label ?propertyLabel .
@@ -255,17 +339,18 @@ WHERE {
   }
 }
 LIMIT 20</pre>
+<div class="proof">
+<strong>Proof:</strong> The query returned meaningful metadata such as location, material, UNESCO ID and heritage criteria.
+</div>
 </div>
 
 <div class="card">
 <h3>Query 5 — ORDER BY + LIMIT</h3>
-<p>This query organized the available metadata alphabetically and limited the result to 15 rows.</p>
-<p><strong>Evidence:</strong> Results included World Heritage Site ID, World Heritage criteria, TDV Encyclopedia of Islam ID, Commons category, and Kazakhstan.travel tourist spot ID.</p>
+<p>This query organizes the metadata alphabetically and limits the results.</p>
 <pre>SELECT ?propertyLabel ?valueLabel
 WHERE {
   wd:Q46069 ?p ?value .
   ?property wikibase:directClaim ?p .
-
   SERVICE wikibase:label {
     bd:serviceParam wikibase:language "en".
     ?property rdfs:label ?propertyLabel .
@@ -274,89 +359,51 @@ WHERE {
 }
 ORDER BY ?propertyLabel
 LIMIT 15</pre>
+<div class="proof">
+<strong>Proof:</strong> Results included World Heritage Site ID, World Heritage criteria,
+TDV Encyclopedia of Islam ID, Commons category and Kazakhstan.travel tourist spot ID.
 </div>
+</div>
+
 </section>
 
 <section id="gaps">
 <h2>Knowledge Gaps</h2>
 <div class="grid">
-<div class="card">
-<h3>Gap 1 — Yasawiyya Sufi Order</h3>
-<p>Wikidata does not explicitly model the connection between the mausoleum and the Yasawiyya Sufi tradition.</p>
-</div>
-<div class="card">
-<h3>Gap 2 — Pilgrimage Site</h3>
-<p>The mausoleum is culturally understood as a pilgrimage destination, but this role is not clearly represented in Wikidata.</p>
-</div>
-<div class="card">
-<h3>Gap 3 — Spiritual Significance</h3>
-<p>The knowledge graph contains factual metadata, but lacks deeper spiritual and religious interpretation.</p>
-</div>
-<div class="card">
-<h3>Gap 4 — Related Heritage Sites</h3>
-<p>Connections with other religious heritage sites in Kazakhstan are not explicitly modeled.</p>
-</div>
-</div>
-<div class="card" style="margin-top:26px">
-<h3>Gap Verification</h3>
-<p>Additional SPARQL queries were used to search for cultural, religious, pilgrimage-related, and symbolic information. These searches returned no matching records, supporting the identification of the gaps.</p>
+<div class="card"><h3>Gap 1 — Yasawiyya Sufi Order</h3><p>The connection with the Yasawiyya Sufi tradition is not explicitly modeled.</p></div>
+<div class="card"><h3>Gap 2 — Pilgrimage Site</h3><p>The role of the mausoleum as a pilgrimage destination is underrepresented.</p></div>
+<div class="card"><h3>Gap 3 — Spiritual Significance</h3><p>The spiritual and religious meaning of the site is not described in detail.</p></div>
+<div class="card"><h3>Gap 4 — Related Heritage Sites</h3><p>Connections with related religious heritage sites in Kazakhstan are missing.</p></div>
 </div>
 </section>
 
 <section id="llm">
-<h2>LLM Evaluation</h2>
+<h2>Using Large Language Models</h2>
 <div class="grid">
 <div class="photo p2"></div>
 <div class="card">
-<h3>Models Used</h3>
-<ul>
-<li>ChatGPT</li>
-<li>Gemini</li>
-</ul>
-<h3>Prompting Techniques</h3>
+<p>We used ChatGPT and Gemini with three prompting techniques:</p>
 <ul>
 <li>Zero-shot prompting</li>
 <li>Few-shot prompting</li>
 <li>Chain-of-Thought prompting</li>
 </ul>
+<p>
+ChatGPT produced more focused and consistent RDF triples, while Gemini generated richer but sometimes broader explanations.
+</p>
 </div>
 </div>
 
-<div class="card" style="margin-top:26px">
-<h3>Prompting Comparison</h3>
 <table>
-<tr>
-<th>Prompting Technique</th>
-<th>ChatGPT</th>
-<th>Gemini</th>
-<th>Human Assessment</th>
-</tr>
-<tr>
-<td>Zero-shot</td>
-<td>Concise RDF triples aligned with the four knowledge gaps.</td>
-<td>More detailed semantic relations and explanations.</td>
-<td>Both relevant. ChatGPT clearer; Gemini richer.</td>
-</tr>
-<tr>
-<td>Few-shot</td>
-<td>Followed the example structure and produced consistent triples.</td>
-<td>Adapted strongly and introduced more complex relations.</td>
-<td>Few-shot improved both models.</td>
-</tr>
-<tr>
-<td>Chain-of-Thought</td>
-<td>Stayed close to the research questions and project focus.</td>
-<td>Generated additional ideas but sometimes moved beyond the scope.</td>
-<td>ChatGPT was more focused; Gemini more exploratory.</td>
-</tr>
+<tr><th>Prompting Technique</th><th>ChatGPT</th><th>Gemini</th><th>Human Assessment</th></tr>
+<tr><td>Zero-shot</td><td>Clear and focused triples.</td><td>Detailed semantic descriptions.</td><td>Both relevant.</td></tr>
+<tr><td>Few-shot</td><td>Consistent with example structure.</td><td>Richer semantic links.</td><td>Improved both models.</td></tr>
+<tr><td>Chain-of-Thought</td><td>Aligned with research gaps.</td><td>More exploratory.</td><td>ChatGPT more focused; Gemini more creative.</td></tr>
 </table>
-</div>
 </section>
 
 <section id="rdf">
-<h2>Final RDF Enrichment Proposal</h2>
-<p>Based on SPARQL exploration and LLM-assisted analysis, four RDF triples were selected for the final enrichment proposal.</p>
-
+<h2>Final RDF Triples</h2>
 <div class="card">
 <pre>:Mausoleum_of_Khoja_Ahmed_Yasawi
     :associatedWith :Yasawiyya_Sufi_Order .
@@ -370,23 +417,15 @@ LIMIT 15</pre>
 :Mausoleum_of_Khoja_Ahmed_Yasawi
     :relatedHeritageSite :Arystan_Bab_Mausoleum .</pre>
 </div>
-
-<table>
-<tr><th>Subject</th><th>Predicate</th><th>Object</th></tr>
-<tr><td>Mausoleum of Khoja Ahmed Yasawi</td><td>associatedWith</td><td>Yasawiyya Sufi Order</td></tr>
-<tr><td>Mausoleum of Khoja Ahmed Yasawi</td><td>servesAs</td><td>Pilgrimage Site</td></tr>
-<tr><td>Mausoleum of Khoja Ahmed Yasawi</td><td>associatedWith</td><td>Sufism</td></tr>
-<tr><td>Mausoleum of Khoja Ahmed Yasawi</td><td>relatedHeritageSite</td><td>Arystan Bab Mausoleum</td></tr>
-</table>
 </section>
 
 <section id="challenges">
-<h2>Challenges</h2>
+<h2>Challenges Faced During the Project</h2>
 <div class="grid">
-<div class="card"><h3>SPARQL Complexity</h3><p>Some queries returned too much metadata, while others returned no records. Queries had to be refined.</p></div>
-<div class="card"><h3>Gap Verification</h3><p>We had to check that the gaps were genuinely missing from Wikidata.</p></div>
-<div class="card"><h3>LLM Output Quality</h3><p>Some LLM outputs were too broad, so human assessment was needed.</p></div>
-<div class="card"><h3>Website Building</h3><p>The website was built and deployed through GitHub Pages.</p></div>
+<div class="card"><h3>SPARQL Complexity</h3><p>Some queries returned too much metadata, while others returned no results.</p></div>
+<div class="card"><h3>Gap Verification</h3><p>We had to verify that the selected gaps were actually missing from Wikidata.</p></div>
+<div class="card"><h3>LLM Limitations</h3><p>LLMs sometimes produced broad or speculative information, so human validation was necessary.</p></div>
+<div class="card"><h3>Website Building</h3><p>Building and publishing the website through GitHub Pages required technical steps and corrections.</p></div>
 </div>
 </section>
 
@@ -394,9 +433,14 @@ LIMIT 15</pre>
 <h2>Conclusion</h2>
 <div class="grid">
 <div class="card">
-<p>Wikidata contains factual information about the mausoleum, including its location, architectural style, UNESCO status, and historical metadata.</p>
-<p>However, SPARQL exploration revealed that cultural, religious, and spiritual aspects are underrepresented.</p>
-<p>ChatGPT and Gemini helped generate RDF enrichment proposals. Human validation was necessary to select the most relevant triples.</p>
+<p>
+The project showed that Wikidata contains structured factual information about the Mausoleum of Khoja Ahmed Yasawi.
+However, cultural, religious and symbolic dimensions are not fully represented.
+</p>
+<p>
+SPARQL helped us explore and verify the knowledge graph. ChatGPT and Gemini helped generate RDF triples for enrichment.
+Human assessment was essential to select the most accurate and relevant triples.
+</p>
 </div>
 <div class="photo p3"></div>
 </div>
@@ -404,7 +448,8 @@ LIMIT 15</pre>
 
 <div class="footer">
 <h2>Thank You</h2>
-<p>KE4H Project — Mausoleum of Khoja Ahmed Yasawi</p>
+<p>Gulnara Kozmet & Sevara Abdulazizova</p>
+<p>Language, Society and Communication</p>
 </div>
 
 </body>
