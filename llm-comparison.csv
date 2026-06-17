@@ -1,0 +1,4 @@
+Prompting Technique,ChatGPT,Gemini,Human Assessment
+Zero-shot,Focused triples,Richer explanations,Both relevant
+Few-shot,Consistent triples,More complex relations,Improved both
+Chain-of-Thought,Close to scope,More exploratory,ChatGPT more focused
